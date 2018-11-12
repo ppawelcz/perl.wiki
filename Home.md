@@ -10,7 +10,7 @@ my %stooges = (
     );
 ```
 ## Tar directory
-```
+```bash
 #!bash
 tar -zcvf compressFileName folderToCompress
 
